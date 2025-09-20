@@ -1,0 +1,77 @@
+/* src/components/Header.css */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 50px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  transition: background-color 0.5s ease-in-out;
+  background-color: transparent;
+}
+
+.header.scrolled {
+  background-color: var(--dark-color);
+  padding: 20px 50px;
+}
+
+.left-controls {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* Định dạng cho logo Noble hoàn chỉnh */
+.logo-full-img {
+  width: 150px; /* Điều chỉnh kích thước phù hợp */
+  height: auto;
+  filter: brightness(0) invert(1); /* Chuyển màu logo sang trắng */
+}
+
+.right-controls {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #fff;
+  font-size: 1rem;
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+}
+
+/* Định dạng cho các icon cờ */
+.lang-switcher .flag-icon {
+  width: 25px; /* Kích thước icon cờ */
+  height: auto;
+  margin-right: 5px;
+  cursor: pointer;
+  border: 1px solid #fff;
+}
+
+.hamburger-menu {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Định dạng cho icon hamburger menu */
+.hamburger-menu img {
+  width: 30px; /* Kích thước icon menu */
+  height: auto;
+  filter: brightness(0) invert(1); /* Chuyển màu icon sang trắng */
+}

@@ -1,0 +1,112 @@
+/* src/components/PhilosophySection.css */
+
+.philosophy-section {
+  padding: 80px 0;
+  background-color: #f5f5f5; /* Nền trắng ngà */
+  position: relative;
+  text-align: center;
+}
+
+/* Lớp phủ nền mờ và vân để tạo hiệu ứng */
+/* Đã sửa lỗi: Sử dụng Base64 Data URI cho nền họa tiết thay vì đường dẫn file ảnh */
+.philosophy-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHCAYAAACzKqdbAAAAFUlEQVQYV2P8/5/h/wMGBgYQ/iAGAC5+ARaR8v9MAAAAAElFTkSuQmCC');
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.philosophy-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.philosophy-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.philosophy-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #c09b69; /* Màu vàng nâu */
+  margin: 10px 0;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.philosophy-subtitle::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 2px;
+  background-color: #c09b69;
+  margin: 10px auto 20px;
+}
+
+.philosophy-description {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #333;
+  margin-top: 0;
+}
+
+.philosophy-items-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 50px;
+}
+
+.philosophy-item {
+  flex: 1;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.icon-wrapper {
+  position: relative;
+  width: 150px; /* Kích thước của con dấu sáp */
+  height: 150px;
+  margin-bottom: 20px;
+}
+
+.philosophy-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.item-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #333;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 768px) {
+  .philosophy-items-container {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+}

@@ -1,0 +1,190 @@
+/* src/components/NewsSection.css */
+
+.news-section {
+  padding: 80px 0;
+  background-color: #ffffff;
+  position: relative;
+}
+
+.news-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHCAYAAACzKqdbAAAAFUlEQVQYV2P8/5/h/wMGBgYQ/iAGAC5+ARaR8v9MAAAAAElFTkSuQmCC');
+  opacity: 0.05;
+  z-index: 0;
+}
+
+.news-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.section-title-news {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #333;
+  line-height: 1.4;
+  text-transform: uppercase;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.news-slider-wrapper {
+  position: relative;
+}
+
+.news-scroll-container {
+  overflow-x: scroll; /* Bật cuộn ngang */
+  overflow-y: hidden;
+  white-space: nowrap; /* Ngăn các item xuống dòng */
+  -webkit-overflow-scrolling: touch; /* Cuộn mượt trên thiết bị di động */
+  scrollbar-width: none; /* Ẩn thanh cuộn cho Firefox */
+}
+
+.news-scroll-container::-webkit-scrollbar {
+  display: none; /* Ẩn thanh cuộn cho Webkit */
+}
+
+.news-items-wrapper {
+  display: flex;
+  gap: 30px; /* Khoảng cách giữa các item */
+  padding: 0 15px; /* Padding để item đầu và cuối không bị dính vào mép */
+}
+
+.news-card-item {
+  flex-shrink: 0; /* Ngăn các item bị co lại */
+  width: 350px; /* Chiều rộng cố định cho mỗi card */
+  height: auto;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-image-box {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.news-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.news-date {
+  position: absolute;
+  top: 15px;
+  right: -5px;
+  background-color: #c09b69;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transform: rotate(90deg);
+  transform-origin: top right;
+  white-space: nowrap;
+}
+
+.news-info {
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.news-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #c09b69;
+  line-height: 1;
+}
+
+.news-description {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  color: #333;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Nút điều hướng tùy chỉnh */
+.news-arrows-container {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  padding: 0 15px;
+}
+
+.news-arrow {
+  background-color: #c09b69;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 2px 5px rgba(0,0,0,0.2));
+  opacity: 1;
+}
+
+.news-arrow:hover {
+  background-color: #a6845d;
+}
+
+.news-arrow.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.prev-arrow {
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+}
+
+.next-arrow {
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+/* Xem tất cả button */
+.view-more-btn-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.view-more-btn {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #c09b69;
+  text-decoration: none;
+  border: 1px solid #c09b69;
+  padding: 15px 30px;
+  transition: all 0.3s ease;
+}
+
+.view-more-btn:hover {
+  background-color: #c09b69;
+  color: #fff;
+}

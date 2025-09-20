@@ -1,0 +1,124 @@
+/* src/components/MagazineSection.css */
+
+.magazine-section {
+  display: flex;
+  background-color: #212121; /* Màu nền đen xám */
+  color: #fff;
+  padding: 80px 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.vertical-text {
+  flex: 0 0 15%; /* Chiều rộng cho phần văn bản dọc */
+  position: relative;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.rotated-text {
+  position: absolute;
+  font-family: 'Times New Roman', serif;
+  font-size: 8rem;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.1); /* Chữ NOBLE mờ */
+  transform: rotate(270deg); /* Xoay 270 độ */
+  transform-origin: center center;
+  white-space: nowrap;
+  left: 50%;
+  top: 50%;
+}
+
+.section-title-magazine {
+  font-family: Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  position: relative;
+  z-index: 1;
+}
+
+.magazine-content {
+  flex: 0 0 85%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.magazine-images {
+  position: relative;
+  display: flex;
+  align-items: flex-end; /* Căn dưới cho các ảnh */
+  height: 400px;
+}
+
+.cover-image {
+  width: 250px;
+  height: auto;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transform: rotate(-5deg); /* Xoay nhẹ ảnh bìa */
+}
+
+.page-image {
+  width: 250px;
+  height: auto;
+  position: absolute;
+  top: 0;
+  left: 150px; /* Vị trí của ảnh trang bên trong */
+  z-index: 1;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.magazine-text {
+  text-align: left;
+  max-width: 400px;
+}
+
+.title-section {
+  margin-bottom: 20px;
+}
+
+.magazine-name {
+  font-family: 'Times New Roman', serif;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.magazine-description {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.magazine-controls {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+}
+
+.magazine-arrow {
+  background: none;
+  border: 1px solid #c09b69;
+  color: #c09b69;
+  font-size: 1.5rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.magazine-arrow:hover {
+  background-color: #c09b69;
+  color: #fff;
+}
